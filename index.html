@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sony WH-1000XM6 — Silence, Perfected</title>
+    <meta name="description" content="Sony WH-1000XM6 flagship wireless noise-cancelling headphones. Precision-engineered for silence. Immersive, lifelike sound. Experience the next generation of audio.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="navbar-inner">
+            <div class="navbar-left">
+                <span class="navbar-logo">WH‑1000XM6</span>
+            </div>
+            <div class="navbar-center">
+                <a href="#hero" class="nav-link" data-section="hero">Overview</a>
+                <a href="#engineering" class="nav-link" data-section="engineering">Technology</a>
+                <a href="#noise-cancelling" class="nav-link" data-section="noise-cancelling">Noise Cancelling</a>
+                <a href="#sound" class="nav-link" data-section="sound">Sound</a>
+                <a href="#cta" class="nav-link" data-section="cta">Specs</a>
+            </div>
+            <div class="navbar-right">
+                <a href="#cta" class="nav-cta" id="nav-cta-btn">Experience WH‑1000XM6</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#hero" class="mobile-nav-link">Overview</a>
+        <a href="#engineering" class="mobile-nav-link">Technology</a>
+        <a href="#noise-cancelling" class="mobile-nav-link">Noise Cancelling</a>
+        <a href="#sound" class="mobile-nav-link">Sound</a>
+        <a href="#cta" class="mobile-nav-link">Specs</a>
+        <a href="#cta" class="mobile-nav-cta">Experience WH‑1000XM6</a>
+    </div>
+
+    <!-- ===== SCROLL CONTAINER ===== -->
+    <div class="scroll-container" id="scroll-container">
+        <!-- Sticky Canvas Wrapper -->
+        <div class="canvas-wrapper">
+            <canvas id="product-canvas"></canvas>
+
+            <!-- ===== HERO SECTION (0–15%) ===== -->
+            <section class="content-overlay hero-section" id="hero">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Flagship Wireless</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Sony</span>
+                        <span class="title-line title-accent">WH‑1000XM6</span>
+                    </h1>
+                    <p class="hero-subtitle">Silence, perfected.</p>
+                    <p class="hero-description">Flagship wireless noise cancelling, re‑engineered for a world that never stops.</p>
+                    <div class="hero-scroll-indicator">
+                        <div class="scroll-line"></div>
+                        <span class="scroll-text">Scroll to explore</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== ENGINEERING SECTION (15–40%) ===== -->
+            <section class="content-overlay engineering-section" id="engineering">
+                <div class="section-content section-left">
+                    <div class="section-label">
+                        <span class="label-line"></span>
+                        <span>01 — Technology</span>
+                    </div>
+                    <h2 class="section-title">Precision‑engineered<br>for silence.</h2>
+                    <div class="section-body">
+                        <p>Custom 40mm drivers, sealed acoustic chambers, and optimized airflow deliver studio‑grade clarity with zero compromise.</p>
+                        <p>Every component is tuned for balance, power, and comfort — hour after hour, flight after flight.</p>
+                    </div>
+                    <div class="feature-chips">
+                        <div class="chip">
+                            <span class="chip-icon">◎</span>
+                            <span>40mm Drivers</span>
+                        </div>
+                        <div class="chip">
+                            <span class="chip-icon">◎</span>
+                            <span>Sealed Chambers</span>
+                        </div>
+                        <div class="chip">
+                            <span class="chip-icon">◎</span>
+                            <span>30h Battery</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== NOISE CANCELLING SECTION (40–65%) ===== -->
+            <section class="content-overlay nc-section" id="noise-cancelling">
+                <div class="section-content section-right">
+                    <div class="section-label">
+                        <span class="label-line"></span>
+                        <span>02 — Noise Cancelling</span>
+                    </div>
+                    <h2 class="section-title">Adaptive noise<br>cancelling, redefined.</h2>
+                    <div class="section-body">
+                        <div class="nc-feature">
+                            <div class="nc-feature-line"></div>
+                            <p>Multi‑microphone array listens in every direction.</p>
+                        </div>
+                        <div class="nc-feature">
+                            <div class="nc-feature-line"></div>
+                            <p>Real‑time noise analysis adapts to your environment.</p>
+                        </div>
+                        <div class="nc-feature">
+                            <div class="nc-feature-line"></div>
+                            <p>Your music stays pure — planes, trains, and crowds fade away.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== SOUND SECTION (65–85%) ===== -->
+            <section class="content-overlay sound-section" id="sound">
+                <div class="section-content section-left">
+                    <div class="section-label">
+                        <span class="label-line"></span>
+                        <span>03 — Sound Quality</span>
+                    </div>
+                    <h2 class="section-title">Immersive,<br>lifelike sound.</h2>
+                    <div class="section-body">
+                        <p>High‑performance drivers unlock detail, depth, and texture in every track you play.</p>
+                        <p>AI‑enhanced DSEE Extreme™ upscaling restores clarity to compressed audio — so every note feels alive, every silence intentional.</p>
+                    </div>
+                    <div class="sound-stats">
+                        <div class="stat">
+                            <span class="stat-value">40<span class="stat-unit">mm</span></span>
+                            <span class="stat-label">Driver Unit</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">4<span class="stat-unit">Hz–40kHz</span></span>
+                            <span class="stat-label">Frequency Range</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-value">LDAC</span>
+                            <span class="stat-label">Hi-Res Audio</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CTA SECTION (85–100%) ===== -->
+            <section class="content-overlay cta-section" id="cta">
+                <div class="cta-content">
+                    <h2 class="cta-title">Hear everything.<br><span class="cta-highlight">Feel nothing else.</span></h2>
+                    <p class="cta-subtitle">WH‑1000XM6. Designed for focus, crafted for comfort.</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn-primary" id="cta-primary">
+                            <span>Experience WH‑1000XM6</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="btn-secondary" id="cta-secondary">See full specs</a>
+                    </div>
+                    <p class="cta-micro">Engineered for airports, offices, and everything in between.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER SPECS BAR ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-heading">WH‑1000XM6</h3>
+                    <p class="footer-text">Industry-leading noise cancelling with Auto NC Optimizer, Crystal clear hands-free calling with AI-based noise reduction.</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Key Specs</h3>
+                    <ul class="footer-specs">
+                        <li><span>Driver:</span> 40mm</li>
+                        <li><span>Battery:</span> Up to 30 hours</li>
+                        <li><span>Charging:</span> USB-C, 3 min = 3 hrs</li>
+                        <li><span>Weight:</span> 252g</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Connectivity</h3>
+                    <ul class="footer-specs">
+                        <li><span>Bluetooth:</span> 5.3</li>
+                        <li><span>Codec:</span> LDAC, AAC, SBC</li>
+                        <li><span>Multipoint:</span> Yes</li>
+                        <li><span>NFC:</span> One-touch</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Features</h3>
+                    <ul class="footer-specs">
+                        <li>Speak-to-Chat</li>
+                        <li>Adaptive Sound Control</li>
+                        <li>DSEE Extreme™</li>
+                        <li>360 Reality Audio</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copyright">© 2026 Sony Corporation. All rights reserved.</span>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== LOADING SCREEN ===== -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">SONY</div>
+            <div class="loading-product">WH‑1000XM6</div>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loading-bar"></div>
+            </div>
+            <div class="loading-percent" id="loading-percent">0%</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
